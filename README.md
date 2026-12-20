@@ -153,6 +153,7 @@ evaluation systems.
 - [Development Log](docs/DEVELOPMENT_LOG.md)
 - [Feature Specifications](docs/FEATURES.md)
 - [System Architecture](docs/ARCHITECTURE.md)
+- [Code Structure](docs/CODE_STRUCTURE.md)
 
 ---
 
